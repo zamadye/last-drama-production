@@ -1,0 +1,21 @@
+name: ai_anime_drama_60s
+title: AI Anime Drama 60 Second Stories
+description: Produce a locked 60 second Indonesian anime drama from six chained AI video clips with verified narration and a ready upload package.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - runtime-child:89dbd0fc-73c3-5aec-b91f-d7b6b6dd19b0
+  - runtime-child:32ce0333-37b8-596e-8182-fafaa8a4acc6
+  - runtime-child:14290d89-71d0-5afd-bb0b-696668ef6267
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: At least one 60 second episode is produced in the window with all six clip transcripts matching the script, ffprobe duration verified at 60 seconds, and no clip regenerated for a mixed narrator voice, in-frame text, or a return to SVG or external voice.
+    window_days: 14
+  needs_review: false
+  rationale: The user locked a single niche on 2026-11-25 and the locked setup at ~/workspace/oddchapter/AI-ANIME-SETUP-LOCKED.md plus ~/workspace/oddchapter/pipeline/PIPELINE.md codifies a proven recipe, BEKAL-01 at ~/workspace/oddchapter/bekal60/BEKAL-60S-TEST.mp4 with six 10 second clips verified word for word and judged sangat bagus. No skill in the inventory covers this method, muse.skill_search returned only avatar_dance_videos, generate_podcast, transcribe_recordings and unrelated skills, and ~/workspace/custom-skills is empty. The window shows the failures this recipe prevents, a truncated 11.7 second master versus a 79.9 second target, garbled in-frame text, a return to SVG and external voice work, and two media.generate_video failures in the failure list. A discoverable skill preserves the exact locked phrases and the whisper plus ffprobe gates instead of leaving them in workspace files that future sessions must rediscover.
+  review_after: 2026-12-09T04:44:23.790853+00:00
+  reviewed_at: 2026-11-25T04:44:23.790853+00:00
+  run_id: sirun_3a5befe98e4c4b26bcab9a859fdc454b

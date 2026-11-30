@@ -1,0 +1,24 @@
+name: ai_anime_drama_long_serial
+title: Long Anime Drama Serials
+description: Produce a 9 to 11 minute Indonesian anime drama episode in six clip segments with locked characters, verified narration and a serial hook.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - fh-Wt7uq5uo
+  - pvMIbphVNwU
+  - Tm1XC43WnkM
+  - _ohzwChCWZA
+  - '7713737681406053633'
+  - sirun_4940b3ef594546baa65fe5f26288b2e2
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: At least one short cut in the window is cut in full-zoom 9:16 format with no blurred background, large Remotion subtitles and the caption call to action FULL STORY CEK YOUTUBE INI, and no short cut is produced in blurred-fill format.
+    window_days: 14
+  review_after: 2026-12-14T04:44:50.249558+00:00
+  needs_review: false
+  rationale: 'The managed long-serial skill still instructs the old blurred-fill Shorts format: ''Cut the short version in blurred fill vertical format, with the full 16 by 9 frame in the centre band, a blurred background, title text above and the call to action below, and never use centre crop because it cuts long captions.'' The user superseded that format on 2026-11-29/30 with full zoom filling 9:16, no blur, large Remotion subtitles and the CTA ''FULL STORY CEK YOUTUBE INI'', and all four EP04 Shorts aired in that new format on 2026-11-30 (YouTube fh-Wt7uq5uo, pvMIbphVNwU, Tm1XC43WnkM, _ohzwChCWZA; TikTok 7713737681406053633), with no blurred-fill version sent. A session cutting the next short by following the skill as written would reproduce the format the user already replaced. This is a different finding from the provenance gate already in the skill, whose measurement runs until 2026-12-13, so it is not a re-proposal of that change. The update changes only the one stale bullet and preserves the rest of the skill, its descriptor and its learning history.'
+  reviewed_at: 2026-11-30T04:44:50.249558+00:00
+  run_id: sirun_47900a12b1064e4b8a7cf4b6807f9cc3
