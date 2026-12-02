@@ -36,7 +36,15 @@
 
 - Extract one frame near second 5 from every clip, and check faces, clothing, setting and the key object.
 
-- Add all on-screen text in editing only, and never ask the video model to draw titles, numbers or captions inside a clip.
+- For the current Revisi 3 production line, require story text to come from the generated clip itself and be readable in the clip, and add no story text in editing.
+
+- Allow only subtitles as post production text inside the video, and keep subtitles separate from story surfaces such as plaques, banners, apron embroidery and stall boards.
+
+- Design each story text surface large and short before generation, and write the exact wording in the clip prompt.
+
+- Reject a clip whose story text is garbled or wrong, and re-roll it within the per-clip cap instead of fixing the text in editing.
+
+- Verify each story text surface with a 3x crop before you pass the clip, and record the surface wording with the clip result.
 
 ## Check lip sync and dialogue density before you pass a clip
 
@@ -66,7 +74,7 @@
 
 - Make the intensity rise through minutes 1 to 3, and do not let it fall after the hook.
 
-- Introduce a new main character with a freeze and a name card at the peak of a signature action, in the episode where that character first appears.
+- Introduce a new main character with a freeze and a name card at the peak of a signature action, in the episode where that character first appears, except for the current Revisi 3 production line where only subtitles may be added in post and no name card may be added in editing.
 
 - Do not reintroduce the main cast in later episodes, and give a supporting character only one repeated habit instead of a card.
 
@@ -110,9 +118,9 @@
 
 - Zernio for publishing the finished master to YouTube, TikTok and Facebook through the registered Zernio connection.
 
-- Use muse.connector_search to find other connectors and muse.skill_search to find related skills.
+- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with Custom Connectors and MCPs, or build a custom connector.
+- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
 
 ## Alternatives for better results
 
